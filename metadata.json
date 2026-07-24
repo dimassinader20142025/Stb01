@@ -1,0 +1,6 @@
+{
+  "name": "STB Emulator",
+  "description": "STB IPTV Emulator application supporting Stalker Portals, M3U Playlists, EPG, Recording and AI program guidance",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
